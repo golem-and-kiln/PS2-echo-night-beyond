@@ -12,22 +12,13 @@
 
 ---
 
-**`enbps2`** splits the clean vanilla decompilation and the native PC port / mods into two unmistakable top-level folders for **Echo Night: Beyond** (PS2, `SLUS_209.28`):
-
-| Folder | Purpose |
-|---|---|
-| **[`Kiln Decomp/`](Kiln%20Decomp/)** | Clean-room vanilla semantic C99 decompilation (`src/`, `include/`, `config/`, `docs/`, `bridge/`) &mdash; kept strictly separate from PC port changes and mods so researchers can inspect or appraise the vanilla decomp directly. |
-| **[`Golem PC Port/`](Golem%20PC%20Port/)** | Native PC port source, HAL, patches, CMake build configuration, and siloed `mods/` built with **Kiln** for **Golem**. |
-
 > **Start Here:** New to the decompilation? Read the **[Explorer's Guide (`Kiln Decomp/docs/GUIDE.md`)](Kiln%20Decomp/docs/GUIDE.md)** to jump straight to gameplay, audio, rendering, or save code.
 
 ## Kiln Decomp Progress
 
-- **C99 Source Units:** `361` clean files (`139,330` lines, `0` lint findings)
-- **Functions & Symbols:** `5,386` semantic C99 functions / `6,319` named symbols
-- **Recovered Types:** `2,673` structs / `16,117` named fields / `5,482` named globals
-
-## Subsystem Map (`Kiln Decomp/src/game/`)
+- 361 files totaling 139,330 lines of code
+- 5,386 functions with 6,319 symbols named
+- 2,673 structs, 16,117 fields, 5,482 globals
 
 | Folder | Files | Purpose |
 |---|---:|---|
@@ -44,10 +35,6 @@
 | [`Kiln Decomp/src/game/player/`](Kiln%20Decomp/src/game/player/) | 11 | player subsystem routines and state |
 | [`Kiln Decomp/src/game/render/`](Kiln%20Decomp/src/game/render/) | 91 | render subsystem routines and state |
 | [`Kiln Decomp/src/game/save/`](Kiln%20Decomp/src/game/save/) | 9 | save subsystem routines and state |
-
-## Golem PC Port Contents (`Golem PC Port/`)
-
-Native Windows x64 PS2 PC port source (`port/`, `game/`, `tests/`, `CMakeLists.txt`). Clone `Arntzen-Software/parallel-gs` into `Golem PC Port/third_party/parallel-gs/` before building.
 
 ## Legal & Clean-Room Notice
 
