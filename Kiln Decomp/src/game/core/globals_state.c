@@ -1,0 +1,62 @@
+/* Shared global state and read-only data tables for Echo Night - Beyond. */
+
+#include "common.h"
+#include "globals.h"
+
+EnbWorldManager *gEnbWorld_ManagerPtr = NULL;
+EnbProfileStack *gEnbProfile_StackPtr = NULL;
+u32 gEnbProfile_TimerOverflowCount = 0U;
+u32 gEnbProfile_TimerScale = 1U;
+s32 gEnbMemCard_ActivePortIndex = 0;
+s32 gEnbMemCard_ActiveSlotIndex = 0;
+s32 gEnbMemCard_SlotActiveMatrix[4][4] = {{0}};
+s32 gEnbMemCard_SlotModeMatrix[4][4] = {{0}};
+s32 gEnbMemCard_ErrorState = 0;
+s32 gEnbMemCard_SlotFreeSpaceMatrix[4][4] = {{0}};
+s32 gEnbMemCard_SlotStatusMatrix[4][4] = {{0}};
+s32 gEnbMemCard_ActiveCommand = 0;
+s32 gEnbMemCard_CommandPhase = 0;
+s32 gEnbMemCard_SubPhase = 0;
+s32 gEnbMemCard_LastSyncResult = 0;
+s32 gEnbMemCard_RetryCount = 0;
+const char *gEnbMemCard_RequestPath = NULL;
+char *gEnbMemCard_CurrentDirBuf = NULL;
+s32 gEnbMemCard_RequestSizeOrMode = 0;
+s32 gEnbMemCard_RequestMaxEntries = 0;
+void *gEnbMemCard_RequestDirTable = NULL;
+void *gEnbMemCard_RequestReadBuf = NULL;
+const void *gEnbMemCard_RequestWriteBuf = NULL;
+u8 gEnbMemCard_DirEntryScratch[0x40] = {0U};
+s32 gEnbMemCard_OpenFileDesc = 0;
+u8 gEnbMemCard_ReadChunkBuf[0x420] = {0U};
+u32 gEnbMemCard_ExistingFileSize = 0U;
+s32 gEnbMemCard_SlotWriteTotalBytes = 0;
+u32 gEnbMemCard_SlotWriteBytesDone = 0U;
+s32 gEnbMemCard_SlotWritePacketSize = 0;
+u32 gEnbMemCard_SlotReadBytesDone = 0U;
+u32 gEnbMemCard_SlotRecordSize = 0U;
+s32 gEnbMemCard_SlotTailOffset = 0;
+s32 gEnbMemCard_SlotReadTotalBytes = 0;
+u32 gEnbMemCard_WriteBytesDone = 0U;
+s32 gEnbMemCard_WriteChunkSize = 0;
+s32 gEnbMemCard_HostFileDesc = 0;
+s32 gEnbMemCard_CopyChunkSize = 0;
+s32 gEnbMemCard_CopyFileSize = 0;
+s32 gEnbMemCard_CopyBytesDone = 0;
+u32 gEnbMemCard_ReadBytesDone = 0U;
+EnbPadSlot gEnbPad_Slots[ENB_PAD_PORT_MAX][ENB_PAD_SLOT_MAX] = {{{0}}};
+u8 gEnbPad_PortSlotMask[ENB_PAD_PORT_MAX] = {0U};
+EnbSifClientData gEnbIopRpc_Client = {{0U}, 0U, {0U}};
+u8 gEnbIopRpc_ServerStack[ENB_IOP_RPC_STACK_SIZE] = {0U};
+EnbIopRpcDispatchFn gEnbIopRpc_Handlers[ENB_IOP_RPC_HANDLER_MAX] = {NULL};
+s32 gEnbIopRpc_Bound = 0;
+s32 gEnbIopRpc_ServerStarted = 0;
+u8 gEnbIopRpc_TxRxBuf[ENB_IOP_RPC_BUF_SIZE] = {0U};
+u8 gEnbIopRpc_ServerBuf[ENB_IOP_RPC_BUF_SIZE] = {0U};
+u8 gEnbIopRpc_ReplyBuf[ENB_IOP_RPC_BUF_SIZE] = {0U};
+u16 gEnbAudio_ResetPendingFlag = 0U;
+EnbSingletonController *gEnbSingleton_ControllerPtr = NULL;
+u32 gEnbParticlePool_SlotStates[1000] = {0U};
+u32 gEnbParticlePool_BucketHeads[16] = {0U};
+const EnbPaletteSlotEntry kEnbPalette_DefaultFallbackEntry = {{0U}};
+u32 kEnbTypeId_DefaultSentinel[4] = {0U};

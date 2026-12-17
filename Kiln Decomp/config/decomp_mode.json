@@ -1,0 +1,10 @@
+{
+  "mode": "semantic",
+  "platform": "ps2",
+  "game": "Echo Night - Beyond",
+  "binary_id": "SLUS_209.28",
+  "verify_label": "Semantic C99 + Oracle",
+  "compiler": "clang -std=gnu99",
+  "sdk_policy": "quarantined",
+  "oracle_repo": "../recomp"
+}

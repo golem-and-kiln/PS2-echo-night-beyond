@@ -1,0 +1,1107 @@
+/* Shared global state and read-only data tables for Echo Night - Beyond. */
+
+#include "common.h"
+#include "globals.h"
+#include "game_protos.h"
+
+const u32 kEnbRoData_Table[64] = {0U};
+u8 gEnbMemoryArena_AssertPushHeapFlag = 1U;
+u8 gEnbMemoryArena_AssertBeginHeapFlag = 1U;
+const u32 kEnbRoData_Table_5[64] = {0U};
+const u32 kEnbRoData_Table_6[64] = {0U};
+const u32 kEnbRoData_Table_7[64] = {0U};
+const u32 kEnbRoData_Table_8[64] = {0U};
+const u32 kEnbRoData_Table_9[64] = {0U};
+const u32 kEnbRoData_Table_10[64] = {0U};
+const u32 kEnbRoData_Table_11[64] = {0U};
+const u32 kEnbRoData_Table_12[64] = {0U};
+const u32 kEnbRoData_Table_13[64] = {0U};
+const u32 kEnbRoData_Table_14[64] = {0U};
+const u32 kEnbRoData_Table_15[64] = {0U};
+const u32 kEnbRoData_Table_16[64] = {0U};
+const u32 kEnbRoData_Table_17[64] = {0U};
+const u32 kEnbRoData_Table_18[64] = {0U};
+const u32 kEnbRoData_Table_19[64] = {0U};
+const u32 kEnbRoData_Table_20[64] = {0U};
+const u32 kEnbRoData_Table_21[64] = {0U};
+const u32 kEnbRoData_Table_22[64] = {0U};
+const u32 kEnbRoData_Table_23[64] = {0U};
+const u32 kEnbRoData_Table_24[64] = {0U};
+const u32 kEnbRoData_Table_25[64] = {0U};
+const u32 kEnbRoData_Table_26[64] = {0U};
+const u32 kEnbRoData_Table_27[64] = {0U};
+const u32 kEnbRoData_Table_28[64] = {0U};
+const EnbMi2ChunkHandlerEntry kEnbMi2Chunk_Handlers[5] = {
+    { 0x5052474FU, EnbMi2Chunk_NoopRelocate, { 0U, 0U, 0U } },
+    { 0x0043494DU, EnbMi2Chunk_NoopRelocate, { 0U, 0U, 0U } },
+    { 0x4D504C50U, EnbMi2Chunk_NoopRelocate, { 0U, 0U, 0U } },
+    { 0x4E4F434AU, EnbMi2Chunk_NoopRelocate, { 0U, 0U, 0U } },
+    { 0x4D414E41U, EnbMi2Chunk_RelocateOffsetTable, { 0U, 0U, 0U } }
+};
+u32 kEnbRoData_Table_30[64] = {0U};
+u32 kEnbRoData_Table_31[64] = {0U};
+u32 kEnbRoData_Table_32[64] = {0U};
+u32 kEnbRoData_Table_33[64] = {0U};
+u32 kEnbRoData_Table_34[64] = {0U};
+u8 gEnbAniFile_AssertObjMismatchFlag = 1U;
+u8 gEnbAnimCtrl_WarnJointMismatch = 1U;
+const s32 kEnbAnimCtrl_ClampMinZero = 0;
+const s32 kEnbProfile_MinStepFrames = 1;
+const s32 kEnbProfile_MaxStepFrames = 3;
+const u32 kEnbRoData_Table_40[64] = {0U};
+const u32 kEnbRoData_Table_41[64] = {0U};
+const u32 kEnbRoData_Table_42[64] = {0U};
+const u32 kEnbRoData_Table_43[64] = {0U};
+const u32 kEnbRoData_Table_44[64] = {0U};
+const char * const kEnbIop_BaseIrxModules[10] = { "SIO2MAN.IRX", "PADMAN.IRX", "LIBSD.IRX", "MODMIDI.IRX", "MODHSYN.IRX", "MODSEIN.IRX", "CDVDSTM.IRX", "MCMAN.IRX", "MCSERV.IRX", "SDRDRV.IRX" };
+const char * const kEnbIop_SoundIrxModules[4] = { "FSSD.IRX", "FSSDSYTH.IRX", "FSSDEVAG.IRX", "FSSDADS.IRX" };
+const EnbPtmf kEnbPtmf_RequestDebugBreak = { 0, -1, EnbEcho3App_RequestDebugBreak };
+const u32 kEnbRoData_Table_48[64] = {0U};
+const u32 kEnbRoData_Table_49[64] = {0U};
+const u32 kEnbRoData_Table_50[64] = {0U};
+const u32 kEnbRoData_Table_51[64] = {0U};
+const u32 kEnbRoData_Table_52[64] = {0U};
+const u32 kEnbRoData_Table_53[64] = {0U};
+const EnbAppArgOptionEntry gEnbAppArg_OptionTable[6] = {
+    { "img",    { 0, -1, EnbAppArgBlock_OnImgArg } },
+    { "cnf",    { 0, -1, EnbAppArgBlock_OnCnfArg } },
+    { "padid",  { 0, -1, EnbAppArgBlock_OnPadIdArg } },
+    { "replay", { 0, -1, EnbAppArgBlock_OnReplayArg } },
+    { "padrec", { 0, -1, EnbAppArgBlock_OnPadRecArg } },
+    { "user",   { 0, -1, EnbAppArgBlock_OnUserArg } }
+};
+u32 kEnbRoData_Table_55[64] = {0U};
+u32 kEnbRoData_Table_56[64] = {0U};
+u32 kEnbRoData_Table_57[64] = {0U};
+u32 kEnbRoData_Table_58[64] = {0U};
+u32 kEnbRoData_Table_59[64] = {0U};
+u32 kEnbRoData_Table_60[64] = {0U};
+const EnbBootPathPair kEnbBoot_PathDefaults[14] = {
+    { "", "" }, { "DATA", "" }, { "BINDDATA", "bind/" }, { "", "" },
+    { "SOUND", "sound/" }, { "ADS", "" }, { "MOVIE", "cdrom0:/pss/" },
+    { "SCRIPT", "script/" }, { "POLYG", "polyg/" }, { "MESSAGE", "message/" },
+    { "SCE_MODULE", "cdrom0:/iop/" }, { "FS_MODULE", "cdrom0:/iop/" },
+    { "USERROOT", "host0:P:/EN3/tool/exe/EN3Launcher/user/" }, { NULL, NULL }
+};
+const char kEnbDebug_EmptyPrintTemplate[256] = "??";
+const s32 kEnbDebugPanel_ClampMinZero = 0;
+const EnbTweakerPropLayout kEnbTweaker_PropTable[8] = {
+    { 1, 16U }, { 1, 16U }, { 2, 20U }, { 2, 20U },
+    { 4, 28U }, { 4, 28U }, { 4, 28U }, { 4, 28U }
+};
+u32 kEnbRoData_Table_65[64] = {0U};
+u8 gEnbSfxEmitter_WarnRefCountOnDestroy = 1U;
+u32 kEnbRoData_Table_67[64] = {0U};
+u8 gEnbVoiceMemory_WarnRefCountOnDestroy = 1U;
+f32 gEnbDraw_DeflickerOffsetDown = 1.0f;
+const s32 kEnbDraw_ZOrderClampMinProj = -1;
+u8 gEnbDraw_WarnZOrderOverflow = 1U;
+const s32 kEnbDraw_ZOrderClampMinFlush = -1;
+u8 gEnbScreenImage_WarnBufSmall = 1U;
+u8 gEnbScreenImage_WarnUnaligned = 1U;
+const f32 kEnbDraw_ClampMinZeroF32 = 0.0f;
+const f32 kEnbDraw_ColorMinZeroF32 = 0.0f;
+const f32 kEnbDraw_ColorMax255F32 = 255.0f;
+const EnbPtmf kEnbDraw_EndFrameSlot08Ptmf = {0, 8, NULL};
+const EnbPtmf kEnbDraw_EndFrameSlot0CPtmf = {0, 12, NULL};
+const EnbPtmf kEnbDraw_EndFrameSlot10Ptmf = {0, 16, NULL};
+const s32 kEnbDraw_ColorMax255S32 = 255;
+const s32 kEnbDraw_ColorMinZeroS32 = 0;
+const u32 kEnbRoData_Table_83[64] = {0U};
+const u32 kEnbRoData_Table_84[64] = {0U};
+const u32 kEnbRoData_Table_85[64] = {0U};
+const u32 kEnbRoData_Table_86[64] = {0U};
+const u32 kEnbRoData_Table_87[64] = {0U};
+const u32 kEnbRoData_Table_88[64] = {0U};
+const u32 kEnbRoData_Table_89[64] = {0U};
+const u32 kEnbRoData_Table_90[64] = {0U};
+const u32 kEnbRoData_Table_91[64] = {0U};
+const u32 kEnbRoData_Table_92[64] = {0U};
+u8 gEnbGhost_WarnLookCam = 1U;
+u8 gEnbGhost_WarnEventArea = 1U;
+const f32 kEnbGhost_SpeedMinF32 = 0.0f;
+const f32 kEnbGhost_SpeedMaxF32 = 999.0f;
+const u32 kEnbRoData_Table_97[64] = {0U};
+const u32 kEnbRoData_Table_98[64] = {0U};
+const u32 kEnbRoData_Table_99[64] = {0U};
+const u32 kEnbRoData_Table_100[64] = {0U};
+u8 gEnbGhost_WarnLoadSceneNull = 1U;
+u8 gEnbGhost_WarnSceneMismatch = 1U;
+u8 gEnbGhost_WarnFogParamNull = 1U;
+u8 gEnbGhost_WarnResLoadFail = 1U;
+const u32 kEnbFile_DeviceModeMap[14] = { 0U, 2U, 2U, 1U, 2U, 0U, 0U, 2U, 2U, 2U, 0U, 0U, 0U, 0U };
+const u32 kEnbRoData_Table_106[64] = {0U};
+const u32 kEnbRoData_Table_107[64] = {0U};
+const u32 kEnbRoData_Table_108[64] = {0U};
+const u32 kEnbRoData_Table_109[64] = {0U};
+EnbFileMetaNode kEnbFileMeta_DummyNode = { { .str = "#Dummy" }, { .rel_offset = 0 }, 0U, { .rel_offset = 0 }, { .str = "" }, 0U, { .rel_offset = 0 } };
+u8 gEnbFile_AssertOpenFailMemBuf = 1U;
+u8 gEnbFile_AssertBindNotFoundMemBuf = 1U;
+u8 gEnbFile_AssertBufTooSmallHost = 1U;
+u8 gEnbFile_AssertBindNotFoundAlloc = 1U;
+u8 gEnbFile_AssertOpenFailAlloc = 1U;
+u8 gEnbFile_AssertBufTooSmallCdvd = 1U;
+u8 gEnbFile_AssertUnsupported = 1U;
+const u32 kEnbRoData_Table_119[64] = {0U};
+const u32 kEnbRoData_Table_120[64] = {0U};
+EnbHitModelHeader gEnbHit_DefaultEmptyHeader = { 0U, { 0U }, 0, 0, { 0x40U }, NULL, NULL, 0U };
+const char *const kEnbHit_SurfaceTm2Names[10] = {
+    "normal.tm2", "move_yuka.tm2", "concrete.tm2", "ladder_tetu.tm2", "carpet.tm2",
+    "iron.tm2", "tile.tm2", "wire_netting.tm2", "plastic.tm2", "water.tm2"
+};
+const s32 kEnbHit_AxisVertexOrder[4] = { 0, 1, 2, 0 };
+f32 gEnbClut_CachedContrast = -1.0f;
+u8 gEnbModel_WarnDeprecatedDrawProg = 1U;
+u8 gEnbModel_WarnVmdVersion2 = 1U;
+u8 gEnbModel_WarnShadowOldFmt = 1U;
+const u32 kEnbRoData_Table_128[64] = {0U};
+const u32 kEnbRoData_Table_129[64] = {0U};
+const f32 kEnbMonitor_AxisMinX = -1.0f;
+const f32 kEnbMonitor_AxisMaxX = 1.0f;
+const f32 kEnbMonitor_AxisMinY = -1.0f;
+const f32 kEnbMonitor_AxisMaxY = 1.0f;
+const u32 kEnbRoData_Table_134[64] = {0U};
+const u32 kEnbRoData_Table_135[64] = {0U};
+const u32 kEnbRoData_Table_136[64] = {0U};
+const u32 kEnbRoData_Table_137[64] = {0U};
+const u32 kEnbRoData_Table_138[64] = {0U};
+const EnbGhostCamPreset kEnbGhostCam_DefaultPreset = {
+    0, 0, { 0U }, { 0.0f, 0.0f, 0.0f, 0.0f }, 0.0f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f, 100.0f
+};
+const u32 kEnbRoData_Table_140[64] = {0U};
+u32 kEnbRoData_Table_141[64] = {0U};
+u32 kEnbRoData_Table_142[64] = {0U};
+u32 kEnbRoData_Table_143[64] = {0U};
+u32 kEnbRoData_Table_144[64] = {0U};
+u32 kEnbRoData_Table_145[64] = {0U};
+u32 kEnbRoData_Table_146[64] = {0U};
+const u32 kEnbRoData_Table_147[64] = {0U};
+const u32 kEnbRoData_Table_148[64] = {0U};
+const u32 kEnbRoData_Table_149[64] = {0U};
+const u32 kEnbRoData_Table_150[64] = {0U};
+const u32 kEnbRoData_Table_151[64] = {0U};
+const u32 kEnbRoData_Table_152[64] = {0U};
+const char *const kEnbPrint_FontTexPaths[2] = { "font/standard.tm2", "font/menu.tm2" };
+const char *const kEnbPrint_FontClutPaths[2] = { "font/standard.ccm", "font/menu.ccm" };
+const EnbPadButtonNameEntry kEnbPad_ButtonNames[16] = {
+    { 0x0010U, "\217\343" },
+    { 0x0040U, "\211\272" },
+    { 0x0080U, "\215\266" },
+    { 0x0020U, "\211E" },
+    { 0x2000U, "\201\233" },
+    { 0x4000U, "\201~" },
+    { 0x1000U, "\201\242" },
+    { 0x8000U, "\201\240" },
+    { 0x0400U, "L1" },
+    { 0x0800U, "R1" },
+    { 0x0100U, "L2" },
+    { 0x0200U, "R2" },
+    { 0x0002U, "L3" },
+    { 0x0004U, "R3" },
+    { 0x0008U, "\203X" },
+    { 0x0001U, "\203Z" }
+};
+const EnbSoundBankMetaView kEnbSound_DummyBankMeta = { "dummy", 0, 999, NULL, 0U };
+const u32 kEnbRoData_Table_157[64] = {0U};
+const u32 kEnbRoData_Table_158[64] = {0U};
+const u32 kEnbRoData_Table_159[64] = {0U};
+const s32 kEnbSound_MinSeVol = 0;
+const s32 kEnbSound_MaxSeVol = 127;
+const s32 kEnbSound_ScenePrefixMaxLen = 31;
+u8 gEnbSound_SpatialModeWarnPending = 1U;
+const s32 kEnbSound_MinBgmVol = 0;
+const s32 kEnbSound_MaxBgmVol = 127;
+const s32 kEnbSound_MinStreamVol = 0;
+const s32 kEnbSound_MaxStreamVol = 127;
+const s32 kEnbSound_MinUpdateVol = 0;
+const s32 kEnbSound_MaxUpdateVol = 127;
+u8 gEnbTexture_IgnoreResetPrompt = 1U;
+u8 gEnbTexture_IgnoreLimitPrompt = 1U;
+u8 gEnbTexture_IgnoreClearAllOnLoadPrompt = 1U;
+u8 gEnbTexture_IgnoreBndOverflowPrompt = 1U;
+s32 gEnbVmd_RenderStage2Flag = 1;
+s32 gEnbVmd_RenderStage3Flag = 1;
+const char *const gEnbVmd_HudTexName_Monitor = "monitor.tm2";
+const char *const gEnbVmd_HudTexName_Heart = "heart.tm2";
+const char *const gEnbVmd_HudTexName_Battery = "battery.tm2";
+const char *const gEnbVmd_HudTexName_Flash = "flash.tm2";
+const char *const gEnbVmd_HudTexName_EventSfx = "event_sfx.tm2";
+u8 gEnbVmd_AssertTexGroupOverflow = 1U;
+u8 gEnbVmd_AssertTexGroupSplit = 1U;
+const s32 kEnbVmd_SpecConstNegOne = -1;
+const s32 kEnbVmd_MaxWaterNameLen = 31;
+s32 gEnbVmd_EnableTexTransferAll = 1;
+u8 gEnbVmd_DebugClipObjFlag = 1U;
+u8 gEnbVmd_DebugClipPrimFlag = 1U;
+s32 gEnbVmd_DebugSplitMode = 1;
+u8 gEnbVmd_EnablePrepass = 1U;
+f32 gEnbVmd_Aa1StripDist = 3.0f;
+f32 gEnbVmd_Aa1VertexClip = 2.0f;
+f32 gEnbVmd_Aa1NormalClip = 0.029999999329447746f;
+s32 gEnbVmd_EnableSpecLighting = 1;
+s32 gEnbVmd_EnableTexTransferAllFlag = 1;
+s32 gEnbVmd_EnableAlphaSplit = 1;
+s32 gEnbVmd_EnableTexTransferTrans = 1;
+s32 gEnbVmd_PolySplitMode = 1;
+s32 gEnbVmd_EnableObjectClip = 1;
+s32 gEnbVmd_EnableStripClip = 1;
+s32 gEnbVmd_ObjClipDebugFlag = 1;
+s32 gEnbVmd_PrimClipDebugFlag = 1;
+f32 gEnbVmd_ShadowNearDist = 1.0f;
+f32 gEnbVmd_ShadowFarDist = 10.0f;
+s32 gEnbVmd_ShadowMaxZ = 255;
+s32 gEnbVmd_ShadowBias = 1;
+s32 gEnbVmd_EnableFogProjScale = 1;
+s32 gEnbVmd_ShadowLightVolClip = 1;
+s32 gEnbVmd_EnableVu1Draw = 1;
+s32 gEnbVmd_DrawSplitBatches = 1;
+s32 gEnbVmd_CpuPolySplit0 = 1;
+s32 gEnbVmd_CpuPolySplit1 = 1;
+s32 gEnbVmd_CpuPolySplit2 = 1;
+u8 gEnbVmd_IgnoreMissingTexPrompt = 1U;
+u32 gEnbVmd_MaterialUnpackQwc = 2U;
+u8 gEnbVmd_IgnoreRenderDebugPrompt = 1U;
+u32 gEnbVmd_DmaMicroprogramTable[12] = {
+    0x00271830U, 0x00272C20U, 0x002743F0U, 0x00279600U, 0x00277E50U, 0x00277710U,
+    0x0027D350U, 0x0027CDF0U, 0x00278B80U, 0x0027A980U, 0x00271300U, 0x00275710U
+};
+const u32 kEnbRoData_Table_222[64] = {0U};
+const u32 kEnbVmd_DmaProgAddr_Batch = 0x00279600U;
+const u32 kEnbVmd_DmaProgAddr_Split = 0x0027D350U;
+const u32 kEnbVmd_DmaProgAddr_Direct = 0x0027CDF0U;
+const u32 kEnbVmd_DmaProgAddr_Env = 0x00278B80U;
+const u32 kEnbRoData_Table_227[64] = {0U};
+const char * const kEnbWorld_ResourceSectionTags[2] = { "MAP_MDL", "OBJ_MDL" };
+const EnbWorldDrawOrderTarget kEnbWorld_DrawOrderTargets[14] = {
+    { gEnbGp_State_264, NULL },
+    { gEnbGp_State_262, NULL },
+    { gEnbGp_State_262, NULL },
+    { gEnbGp_State_262, NULL },
+    { gEnbGp_State_262, NULL },
+    { gEnbGp_State_291, gEnbGp_State_300 },
+    { gEnbGp_State_262, NULL },
+    { NULL, gEnbGp_State_262 },
+    { gEnbGp_State_262, NULL },
+    { gEnbGp_State_302, NULL },
+    { gEnbGp_State_266, gEnbGp_State_268 },
+    { gEnbGp_State_262, NULL },
+    { gEnbGp_State_262, NULL },
+    { gEnbGp_State_262, NULL }
+};
+const char kEnbWorld_DrawOrderLabels[14][36] = {
+    "\224w\214i",
+    "\203}\203b\203v\225s\223\247\226\276",
+    "\203I\203u\203W\203F\203N\203g\225s\223\247\226\276\202\305\203e\203N\203X\203`\203\203\213\244\227L",
+    "\203I\203u\203W\203F\203N\203g\225s\223\247\226\276",
+    "\211e",
+    "\211e\223\212\211e",
+    "\224\275\216\313",
+    "\224\274\223\247\226\276",
+    "\203p\201[\203e\203B\203N\203\213",
+    "\203t\203\212\203b\203J\201[\203t\203B\203\213\203^\201[",
+    "\203f\203o\203b\203O\203\202\203f\203\213",
+    "\203f\203o\203b\203O\203}\203b\203v\223\226\202\275\202\350",
+    "\203w\203\213\203\201\203b\203g",
+    "\203t\203\215\203\223\203g\203G\203\223\203h"
+};
+u8 gEnbDebug_MapDrawMode = 0U;
+u8 gEnbDebug_ObjDrawMode = 0U;
+u8 gEnbDebug_PlayerDrawMode = 0U;
+u8 gEnbDebug_GhostDrawMode = 0U;
+u8 gEnbDebug_VisorVisible = 1U;
+u8 gEnbDebug_PlayerLosVisible = 0U;
+u8 gEnbDebug_EffectRangeVisible = 0U;
+u8 gEnbDebug_CameraLosVisible = 0U;
+u8 gEnbWorld_WarnMissingGhostModel = 1U;
+const u32 kEnbRoData_Table_240[64] = {0U};
+const u32 kEnbRoData_Table_241[64] = {0U};
+u8 gEnbWorld_WarnMissingNearestDoor = 1U;
+u8 gEnbWorld_WarnSetFogNullParam = 1U;
+u8 gEnbWorld_WarnSceneEnvDebugMenuFail = 1U;
+const u32 kEnbRoData_Table_245[64] = {0U};
+const u32 kEnbRoData_Table_246[64] = {0U};
+const u32 kEnbRoData_Table_247[64] = {0U};
+const u32 kEnbRoData_Table_248[64] = {0U};
+const u32 kEnbRoData_Table_249[64] = {0U};
+const u32 kEnbRoData_Table_250[64] = {0U};
+const u32 kEnbRoData_Table_251[64] = {0U};
+const u32 kEnbRoData_Table_252[64] = {0U};
+const u32 kEnbRoData_Table_253[64] = {0U};
+const s32 kEnbHostIo_ZeroReadCount = 0;
+u8 gEnbMemoryHeap_AssertSeekPosFlag = 1U;
+const u32 kEnbPad_PortSlotMap[64] = {
+    0x00000000U, 0x00000000U, 0x00000001U, 0x00000000U, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU,
+    0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU,
+    0x00000000U, 0x00000000U, 0x00000000U, 0x00000001U, 0x00000000U, 0x00000002U, 0x00000000U, 0x00000003U,
+    0x00000001U, 0x00000000U, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU,
+    0x00000000U, 0x00000000U, 0x00000001U, 0x00000000U, 0x00000001U, 0x00000001U, 0x00000001U, 0x00000002U,
+    0x00000001U, 0x00000003U, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU, 0xFFFFFFFFU,
+    0x00000000U, 0x00000000U, 0x00000000U, 0x00000001U, 0x00000000U, 0x00000002U, 0x00000000U, 0x00000003U,
+    0x00000001U, 0x00000000U, 0x00000001U, 0x00000001U, 0x00000001U, 0x00000002U, 0x00000001U, 0x00000003U
+};
+const s32 kEnbAudio_SeVolMin = 0;
+const s32 kEnbAudio_SeVolMax = 127;
+const f32 kEnbStream_FadeMin = 0.0f;
+const f32 kEnbStream_FadeMax = 1.0f;
+const s32 kEnbStream_VolMin = 0;
+const s32 kEnbStream_VolMax = 127;
+const s16 kEnbAudio_QuarterSinTable[128] = {
+    0,     202,   405,   607,   810,   1012,  1214,  1416,
+    1618,  1820,  2021,  2222,  2422,  2623,  2822,  3022,
+    3221,  3419,  3617,  3814,  4011,  4207,  4403,  4598,
+    4792,  4985,  5178,  5370,  5561,  5751,  5940,  6129,
+    6316,  6503,  6688,  6873,  7056,  7238,  7420,  7600,
+    7779,  7956,  8133,  8308,  8482,  8655,  8826,  8996,
+    9165,  9332,  9498,  9663,  9825,  9987,  10147, 10305,
+    10462, 10617, 10770, 10922, 11073, 11221, 11368, 11513,
+    11656, 11798, 11937, 12075, 12211, 12345, 12478, 12608,
+    12737, 12863, 12988, 13110, 13231, 13349, 13466, 13580,
+    13692, 13802, 13911, 14017, 14120, 14222, 14322, 14419,
+    14514, 14607, 14698, 14786, 14872, 14956, 15038, 15117,
+    15194, 15268, 15341, 15411, 15478, 15544, 15606, 15667,
+    15725, 15781, 15834, 15885, 15933, 15979, 16023, 16064,
+    16102, 16138, 16172, 16203, 16232, 16258, 16282, 16303,
+    16322, 16338, 16352, 16363, 16372, 16378, 16382, 16383
+};
+const char * const kEnbEvent_ScriptDirPrefixes[3] = { "obj/", "obj/", "ghost/" };
+const u32 kEnbDoc_DefaultZeroTuple[4] = { 0U, 0U, 0U, 0U };
+const EnbDocSaveCategoryDesc kEnbDoc_InitSaveCategories[4] = { { "Player", 0, 0 }, { "Object", 0, 0 }, { "Item", 0, 0 }, { "Character", 0, 0 } };
+u8 gEnbDoc_InitSaveWarnOnce = 1U;
+const EnbDocSaveCategoryDesc kEnbDoc_LoadSaveCategories[3] = { { "Object", 0, 0 }, { "Item", 0, 0 }, { "Character", 0, 0 } };
+u8 gEnbDoc_FogWarnOnce = 1U;
+const s32 kEnbDoc_MaxSaveItems = 64;
+const s32 kEnbDoc_MaxExportItems = 64;
+u8 gEnbDoc_WarnMissingHealBoxOnAdd = 1U;
+u8 gEnbDoc_WarnMissingHealBoxOnRemove = 1U;
+const u32 kEnbRoData_Table_276[64] = {0U};
+const u32 kEnbRoData_Table_277[64] = {0U};
+const u32 kEnbRoData_Table_279[64] = {0U};
+const u32 kEnbRoData_Table_280[64] = {0U};
+const u32 kEnbRoData_Table_281[64] = {0U};
+u8 gEnbFilter_NoNoiseWarnOnce = 1U;
+const u32 kEnbRoData_Table_283[64] = {0U};
+const u32 kEnbRoData_Table_284[64] = {0U};
+const u32 kEnbRoData_Table_285[64] = {0U};
+u32 kEnbRoData_Table_286[64] = {0U};
+const u32 kEnbRoData_Table_287[64] = {0U};
+const u32 kEnbRoData_Table_288[64] = {0U};
+const u32 kEnbRoData_Table_289[64] = {0U};
+const u32 kEnbRoData_Table_290[64] = {0U};
+const u32 kEnbRoData_Table_291[64] = {0U};
+const u32 kEnbRoData_Table_292[64] = {0U};
+const u32 kEnbRoData_Table_293[64] = {0U};
+const u32 kEnbRoData_Table_294[64] = {0U};
+u32 kEnbRoData_Table_295[64] = {0U};
+u32 kEnbRoData_Table_296[64] = {0U};
+u32 kEnbRoData_Table_297[64] = {0U};
+u32 kEnbRoData_Table_298[64] = {0U};
+const u32 kEnbRoData_Table_299[64] = {0U};
+const u32 kEnbRoData_Table_300[64] = {0U};
+const u32 kEnbRoData_Table_301[64] = {0U};
+const u32 kEnbRoData_Table_302[64] = {0U};
+const u32 kEnbRoData_Table_303[64] = {0U};
+u32 kEnbRoData_Table_304[64] = {0U};
+const u32 kEnbRoData_Table_305[64] = {0U};
+const u32 kEnbRoData_Table_306[64] = {0U};
+const u32 kEnbRoData_Table_307[64] = {0U};
+const u32 kEnbRoData_Table_308[64] = {0U};
+u32 kEnbRoData_Table_309[64] = {0U};
+u32 kEnbRoData_Table_310[64] = {0U};
+u32 kEnbRoData_Table_311[64] = {0U};
+u32 kEnbRoData_Table_312[64] = {0U};
+u32 kEnbRoData_Table_313[64] = {0U};
+const u32 kEnbRoData_Table_314[64] = {0U};
+const u32 kEnbRoData_Table_315[64] = {0U};
+const u32 kEnbRoData_Table_316[64] = {0U};
+const u32 kEnbRoData_Table_317[64] = {0U};
+const u32 kEnbRoData_Table_318[64] = {0U};
+const u32 kEnbRoData_Table_319[64] = {0U};
+u32 kEnbRoData_Table_320[64] = {0U};
+const u32 kEnbRoData_Table_321[64] = {0U};
+const u32 kEnbRoData_Table_322[64] = {0U};
+const u32 kEnbRoData_Table_323[64] = {0U};
+const u32 kEnbRoData_Table_324[64] = {0U};
+const u32 kEnbRoData_Table_325[64] = {0U};
+const u32 kEnbRoData_Table_326[64] = {0U};
+const u32 kEnbRoData_Table_327[64] = {0U};
+const u32 kEnbRoData_Table_328[64] = {0U};
+const u32 kEnbRoData_Table_329[64] = {0U};
+const u32 kEnbRoData_Table_330[64] = {0U};
+const u32 kEnbRoData_Table_331[64] = {0U};
+const u32 kEnbRoData_Table_332[64] = {0U};
+const u32 kEnbRoData_Table_333[64] = {0U};
+const u32 kEnbRoData_Table_334[64] = {0U};
+const u32 kEnbRoData_Table_335[64] = {0U};
+const u32 kEnbRoData_Table_336[64] = {0U};
+const u32 kEnbRoData_Table_337[64] = {0U};
+const u32 kEnbRoData_Table_338[64] = {0U};
+const u32 kEnbRoData_Table_339[64] = {0U};
+const u32 kEnbRoData_Table_340[64] = {0U};
+const u32 kEnbRoData_Table_341[64] = {0U};
+const u32 kEnbRoData_Table_342[64] = {0U};
+const u32 kEnbRoData_Table_343[64] = {0U};
+const u32 kEnbRoData_Table_344[64] = {0U};
+const u32 kEnbRoData_Table_345[64] = {0U};
+const u32 kEnbRoData_Table_346[64] = {0U};
+const u32 kEnbRoData_Table_347[64] = {0U};
+const u32 kEnbRoData_Table_348[64] = {0U};
+const u32 kEnbRoData_Table_349[64] = {0U};
+const u32 kEnbRoData_Table_350[64] = {0U};
+const u32 kEnbRoData_Table_351[64] = {0U};
+const u32 kEnbRoData_Table_352[64] = {0U};
+const u32 kEnbRoData_Table_353[64] = {0U};
+const u32 kEnbRoData_Table_354[64] = {0U};
+const u32 kEnbRoData_Table_355[64] = {0U};
+const u32 kEnbRoData_Table_356[64] = {0U};
+const u32 kEnbRoData_Table_357[64] = {0U};
+const u32 kEnbRoData_Table_358[64] = {0U};
+const u32 kEnbRoData_Table_359[64] = {0U};
+const u32 kEnbRoData_Table_360[64] = {0U};
+const u32 kEnbRoData_Table_361[64] = {0U};
+const u32 kEnbRoData_Table_362[64] = {0U};
+const u32 kEnbRoData_Table_363[64] = {0U};
+const u32 kEnbRoData_Table_364[64] = {0U};
+const u32 kEnbRoData_Table_365[64] = {0U};
+const u32 kEnbRoData_Table_366[64] = {0U};
+const u32 kEnbRoData_Table_367[64] = {0U};
+const u32 kEnbRoData_Table_368[64] = {0U};
+const u32 kEnbRoData_Table_369[64] = {0U};
+const u32 kEnbRoData_Table_370[64] = {0U};
+const u32 kEnbRoData_Table_371[64] = {0U};
+const u32 kEnbRoData_Table_372[64] = {0U};
+const u32 kEnbRoData_Table_373[64] = {0U};
+const u32 kEnbRoData_Table_374[64] = {0U};
+const u32 kEnbRoData_Table_375[64] = {0U};
+const u32 kEnbRoData_Table_376[64] = {0U};
+const u32 kEnbRoData_Table_377[64] = {0U};
+const u32 kEnbRoData_Table_378[64] = {0U};
+u32 kEnbRoData_Table_379[64] = {0U};
+u32 kEnbRoData_Table_380[64] = {0U};
+u32 kEnbRoData_Table_381[64] = {0U};
+const u32 kEnbRoData_Table_382[64] = {0U};
+u32 kEnbRoData_Table_383[64] = {0U};
+u32 kEnbRoData_Table_384[64] = {0U};
+const u32 kEnbRoData_Table_385[64] = {0U};
+const u32 kEnbRoData_Table_386[64] = {0U};
+u32 kEnbRoData_Table_387[64] = {0U};
+u32 kEnbRoData_Table_388[64] = {0U};
+const u32 kEnbRoData_Table_389[64] = {0U};
+s32 gEnbVmd_CalcSearchLightFlag = 1;
+f32 gEnbVmd_SearchLightBrightness = 1.0f;
+s32 gEnbVmd_SearchLightDiffuseFlag = 1;
+s32 gEnbVmd_SearchLightSpecularFlag = 1;
+f32 gEnbVmd_SearchLightFarStartDist = 1.0f;
+f32 gEnbVmd_SearchLightFarEndDist = 8.0f;
+f32 gEnbVmd_SearchLightFarEndAngle = 0.20000000298023224f;
+const u32 kEnbRoData_Table_398[64] = {0U};
+const u32 kEnbRoData_Table_399[64] = {0U};
+const u32 kEnbRoData_Table_400[64] = {0U};
+const u32 kEnbRoData_Table_401[64] = {0U};
+const u32 kEnbRoData_Table_402[64] = {0U};
+const u32 kEnbRoData_Table_403[64] = {0U};
+const u32 kEnbRoData_Table_404[64] = {0U};
+const u32 kEnbRoData_Table_405[64] = {0U};
+const u32 kEnbRoData_Table_406[64] = {0U};
+const u32 kEnbRoData_Table_407[64] = {0U};
+const u32 kEnbRoData_Table_408[64] = {0U};
+const u32 kEnbRoData_Table_409[64] = {0U};
+const u32 kEnbRoData_Table_410[64] = {0U};
+u32 kEnbRoData_Table_411[64] = {0U};
+u32 kEnbRoData_Table_412[64] = {0U};
+const u32 kEnbRoData_Table_413[64] = {0U};
+u32 kEnbRoData_Table_414[64] = {0U};
+const u32 kEnbRoData_Table_415[64] = {0U};
+const u32 kEnbRoData_Table_416[64] = {0U};
+const u32 kEnbRoData_Table_417[64] = {0U};
+const u32 kEnbRoData_Table_418[64] = {0U};
+u32 kEnbRoData_Table_419[64] = {0U};
+u32 kEnbRoData_Table_420[64] = {0U};
+const u32 kEnbRoData_Table_421[64] = {0U};
+const u32 kEnbRoData_Table_422[64] = {0U};
+const u32 kEnbRoData_Table_423[64] = {0U};
+const u32 kEnbRoData_Table_424[64] = {0U};
+const u32 kEnbRoData_Table_425[64] = {0U};
+const u32 kEnbRoData_Table_426[64] = {0U};
+const u32 kEnbRoData_Table_427[64] = {0U};
+const u32 kEnbRoData_Table_428[64] = {0U};
+const u32 kEnbRoData_Table_429[64] = {0U};
+const u32 kEnbRoData_Table_430[64] = {0U};
+u32 kEnbRoData_Table_431[64] = {0U};
+u32 kEnbRoData_Table_433[64] = {0U};
+u32 kEnbRoData_Table_434[64] = {0U};
+const u32 kEnbRoData_Table_435[64] = {0U};
+u32 kEnbRoData_Table_436[64] = {0U};
+u32 kEnbRoData_Table_437[64] = {0U};
+const u32 kEnbRoData_Table_438[64] = {0U};
+const u32 kEnbRoData_Table_439[64] = {0U};
+const u32 kEnbRoData_Table_440[64] = {0U};
+const u32 kEnbRoData_Table_441[64] = {0U};
+u32 gEnbCollision_WallEnabled = 1U;
+u32 gEnbCollision_FloorEnabled = 1U;
+u32 gEnbCollision_SphereEnabled = 1U;
+s32 gEnbHit_DrawWireframeMode = 1;
+u32 kEnbRoData_Table_446[64] = {0U};
+const u32 kEnbRoData_Table_447[64] = {0U};
+const u32 kEnbRoData_Table_448[64] = {0U};
+const u32 kEnbRoData_Table_449[64] = {0U};
+const u32 kEnbRoData_Table_450[64] = {0U};
+const u32 kEnbRoData_Table_451[64] = {0U};
+const u32 kEnbRoData_Table_452[64] = {0U};
+const u32 kEnbRoData_Table_453[64] = {0U};
+const u32 kEnbRoData_Table_454[64] = {0U};
+const u32 kEnbRoData_Table_455[64] = {0U};
+const u32 kEnbRoData_Table_456[64] = {0U};
+const u32 kEnbRoData_Table_457[64] = {0U};
+const u32 kEnbRoData_Table_458[64] = {0U};
+const u32 kEnbRoData_Table_459[64] = {0U};
+const u32 kEnbRoData_Table_460[64] = {0U};
+const u32 kEnbRoData_Table_461[64] = {0U};
+const u32 kEnbRoData_Table_462[64] = {0U};
+const u32 kEnbRoData_Table_463[64] = {0U};
+const u32 kEnbRoData_Table_464[64] = {0U};
+const u32 kEnbRoData_Table_465[64] = {0U};
+const u32 kEnbRoData_Table_466[64] = {0U};
+const u32 kEnbRoData_Table_467[64] = {0U};
+const u32 kEnbRoData_Table_468[64] = {0U};
+const u32 kEnbRoData_Table_469[64] = {0U};
+const u32 kEnbRoData_Table_470[64] = {0U};
+const u32 kEnbRoData_Table_471[64] = {0U};
+const u32 kEnbRoData_Table_472[64] = {0U};
+const u32 kEnbRoData_Table_473[64] = {0U};
+const u32 kEnbRoData_Table_474[64] = {0U};
+const u32 kEnbRoData_Table_475[64] = {0U};
+const u32 kEnbRoData_Table_476[64] = {0U};
+const u32 kEnbRoData_Table_477[64] = {0U};
+const u32 kEnbRoData_Table_478[64] = {0U};
+const u32 kEnbRoData_Table_479[64] = {0U};
+u32 kEnbRoData_Table_480[64] = {0U};
+const u32 kEnbRoData_Table_481[64] = {0U};
+const u32 kEnbRoData_Table_482[64] = {0U};
+const u32 kEnbRoData_Table_483[64] = {0U};
+const u32 kEnbRoData_Table_484[64] = {0U};
+const u32 kEnbRoData_Table_485[64] = {0U};
+const u32 kEnbRoData_Table_486[64] = {0U};
+const u32 kEnbRoData_Table_487[64] = {0U};
+const u32 kEnbRoData_Table_488[64] = {0U};
+const u32 kEnbRoData_Table_489[64] = {0U};
+const u32 kEnbRoData_Table_490[64] = {0U};
+const u32 kEnbRoData_Table_491[64] = {0U};
+u32 kEnbRoData_Table_492[64] = {0U};
+u32 kEnbRoData_Table_493[64] = {0U};
+const u32 kEnbRoData_Table_494[64] = {0U};
+const u32 kEnbRoData_Table_495[64] = {0U};
+const u32 kEnbRoData_Table_496[64] = {0U};
+const u32 kEnbRoData_Table_497[64] = {0U};
+const u32 kEnbRoData_Table_498[64] = {0U};
+const u32 kEnbRoData_Table_499[64] = {0U};
+const u32 kEnbRoData_Table_500[64] = {0U};
+const u32 kEnbRoData_Table_501[64] = {0U};
+u32 kEnbRoData_Table_502[64] = {0U};
+const u32 kEnbRoData_Table_503[64] = {0U};
+const u32 kEnbRoData_Table_504[64] = {0U};
+const u32 kEnbRoData_Table_505[64] = {0U};
+const u32 kEnbRoData_Table_506[64] = {0U};
+u32 kEnbRoData_Table_507[64] = {0U};
+u32 kEnbRoData_Table_508[64] = {0U};
+const u32 kEnbRoData_Table_509[64] = {0U};
+const u32 kEnbRoData_Table_510[64] = {0U};
+const u32 kEnbRoData_Table_511[64] = {0U};
+const u32 kEnbRoData_Table_512[64] = {0U};
+const u32 kEnbRoData_Table_513[64] = {0U};
+const u32 kEnbRoData_Table_514[64] = {0U};
+const u32 kEnbRoData_Table_515[64] = {0U};
+const u32 kEnbRoData_Table_516[64] = {0U};
+const u32 kEnbRoData_Table_517[64] = {0U};
+const u32 kEnbRoData_Table_518[64] = {0U};
+const u32 kEnbRoData_Table_519[64] = {0U};
+const u32 kEnbRoData_Table_520[64] = {0U};
+const u32 kEnbRoData_Table_521[64] = {0U};
+u32 kEnbRoData_Table_522[64] = {0U};
+u32 kEnbRoData_Table_523[64] = {0U};
+const u32 kEnbRoData_Table_524[64] = {0U};
+const u32 kEnbRoData_Table_525[64] = {0U};
+const u32 kEnbRoData_Table_526[64] = {0U};
+const u32 kEnbRoData_Table_527[64] = {0U};
+const u32 kEnbRoData_Table_528[64] = {0U};
+const u32 kEnbRoData_Table_529[64] = {0U};
+const u32 kEnbRoData_Table_530[64] = {0U};
+const u32 kEnbRoData_Table_531[64] = {0U};
+const u32 kEnbRoData_Table_532[64] = {0U};
+const u32 kEnbRoData_Table_533[64] = {0U};
+const u32 kEnbRoData_Table_534[64] = {0U};
+const u32 kEnbRoData_Table_535[64] = {0U};
+const u32 kEnbRoData_Table_536[64] = {0U};
+const u32 kEnbRoData_Table_537[64] = {0U};
+const u32 kEnbRoData_Table_538[64] = {0U};
+const u32 kEnbRoData_Table_539[64] = {0U};
+const u32 kEnbRoData_Table_540[64] = {0U};
+u32 kEnbRoData_Table_541[64] = {0U};
+u32 kEnbRoData_Table_542[64] = {0U};
+u32 kEnbRoData_Table_543[64] = {0U};
+u32 kEnbRoData_Table_544[64] = {0U};
+const u32 kEnbRoData_Table_545[64] = {0U};
+const u32 kEnbRoData_Table_546[64] = {0U};
+const u32 kEnbRoData_Table_547[64] = {0U};
+const u32 kEnbRoData_Table_548[64] = {0U};
+const u32 kEnbRoData_Table_549[64] = {0U};
+const u32 kEnbRoData_Table_550[64] = {0U};
+const u32 kEnbRoData_Table_551[64] = {0U};
+const u32 kEnbRoData_Table_552[64] = {0U};
+const u32 kEnbRoData_Table_553[64] = {0U};
+const u32 kEnbRoData_Table_554[64] = {0U};
+const u32 kEnbRoData_Table_555[64] = {0U};
+const u32 kEnbRoData_Table_556[64] = {0U};
+const u32 kEnbRoData_Table_557[64] = {0U};
+const u32 kEnbRoData_Table_558[64] = {0U};
+const u32 kEnbRoData_Table_559[64] = {0U};
+const u32 kEnbRoData_Table_560[64] = {0U};
+const u32 kEnbRoData_Table_561[64] = {0U};
+const u32 kEnbRoData_Table_562[64] = {0U};
+const u32 kEnbRoData_Table_563[64] = {0U};
+const u32 kEnbRoData_Table_564[64] = {0U};
+const u32 kEnbRoData_Table_565[64] = {0U};
+u32 kEnbRoData_Table_566[64] = {0U};
+const u32 kEnbRoData_Table_567[64] = {0U};
+const u32 kEnbRoData_Table_568[64] = {0U};
+const u32 kEnbRoData_Table_569[64] = {0U};
+const u32 kEnbRoData_Table_570[64] = {0U};
+const u32 kEnbRoData_Table_571[64] = {0U};
+const u32 kEnbRoData_Table_572[64] = {0U};
+const u32 kEnbRoData_Table_573[64] = {0U};
+const u32 kEnbRoData_Table_574[64] = {0U};
+const u32 kEnbRoData_Table_575[64] = {0U};
+const u32 kEnbRoData_Table_576[64] = {0U};
+const u32 kEnbRoData_Table_577[64] = {0U};
+const u32 kEnbRoData_Table_578[64] = {0U};
+const u32 kEnbRoData_Table_579[64] = {0U};
+const u32 kEnbRoData_Table_580[64] = {0U};
+u32 kEnbRoData_Table_581[64] = {0U};
+u32 kEnbRoData_Table_582[64] = {0U};
+u32 kEnbRoData_Table_583[64] = {0U};
+u32 kEnbRoData_Table_584[64] = {0U};
+const u32 kEnbRoData_Table_585[64] = {0U};
+const u32 kEnbRoData_Table_586[64] = {0U};
+const u32 kEnbRoData_Table_587[64] = {0U};
+const u32 kEnbRoData_Table_588[64] = {0U};
+const u32 kEnbRoData_Table_589[64] = {0U};
+const u32 kEnbRoData_Table_590[64] = {0U};
+const u32 kEnbRoData_Table_591[64] = {0U};
+const u32 kEnbRoData_Table_592[64] = {0U};
+const u32 kEnbRoData_Table_593[64] = {0U};
+const u32 kEnbRoData_Table_594[64] = {0U};
+const u32 kEnbRoData_Table_595[64] = {0U};
+const u32 kEnbRoData_Table_596[64] = {0U};
+const u32 kEnbRoData_Table_597[64] = {0U};
+const u32 kEnbRoData_Table_598[64] = {0U};
+const u32 kEnbRoData_Table_599[64] = {0U};
+const u32 kEnbRoData_Table_600[64] = {0U};
+const u32 kEnbRoData_Table_601[64] = {0U};
+const u32 kEnbRoData_Table_602[64] = {0U};
+const u32 kEnbRoData_Table_603[64] = {0U};
+u32 kEnbRoData_Table_604[64] = {0U};
+u32 kEnbRoData_Table_605[64] = {0U};
+u32 kEnbRoData_Table_606[64] = {0U};
+const u32 kEnbRoData_Table_607[64] = {0U};
+const u32 kEnbRoData_Table_608[64] = {0U};
+const u32 kEnbRoData_Table_609[64] = {0U};
+const u32 kEnbRoData_Table_610[64] = {0U};
+const u32 kEnbRoData_Table_611[64] = {0U};
+const u32 kEnbRoData_Table_612[64] = {0U};
+const u32 kEnbRoData_Table_613[64] = {0U};
+const u32 kEnbRoData_Table_614[64] = {0U};
+const u32 kEnbRoData_Table_615[64] = {0U};
+const u32 kEnbRoData_Table_616[64] = {0U};
+const u32 kEnbRoData_Table_617[64] = {0U};
+const u32 kEnbRoData_Table_618[64] = {0U};
+const u32 kEnbRoData_Table_619[64] = {0U};
+const u32 kEnbRoData_Table_620[64] = {0U};
+const u32 kEnbRoData_Table_621[64] = {0U};
+const u32 kEnbRoData_Table_622[64] = {0U};
+const u32 kEnbRoData_Table_623[64] = {0U};
+const u32 kEnbRoData_Table_624[64] = {0U};
+const u32 kEnbRoData_Table_625[64] = {0U};
+u32 kEnbRoData_Table_626[64] = {0U};
+u32 kEnbRoData_Table_627[64] = {0U};
+s32 gEnbVmd_DrawReflMapFlag = 1;
+s32 gEnbVmd_DrawReflModelFlag = 1;
+s32 gEnbVmd_ReflAllPassFlag = 1;
+s32 gEnbVmd_CopyFrameAlphaFlag = 1;
+s32 gEnbVmd_CreateLowLevelFlag = 1;
+s32 gEnbVmd_CreateLowLevel1Flag = 1;
+s32 gEnbVmd_CreateLowLevelAlpha3Flag = 1;
+s32 gEnbVmd_CopyLowLevel3Flag = 1;
+s32 gEnbVmd_LowLevelCopyX = 3;
+s32 gEnbVmd_LowLevelCopyY = 3;
+s32 gEnbVmd_LowLevelCopyTX = 3;
+s32 gEnbVmd_LowLevelCopyTY = 3;
+s32 gEnbVmd_ReflAlphaCopyX = 2;
+s32 gEnbVmd_ReflAlphaCopyY = 2;
+s32 gEnbVmd_ReflAlphaCopyTX = 2;
+s32 gEnbVmd_ReflAlphaCopyTY = 2;
+s32 gEnbVmd_ReflMap2Width = 128;
+s32 gEnbVmd_ReflMap2Height = 128;
+s32 gEnbVmd_SpriteSplitFlag0 = 1;
+s32 gEnbVmd_SpriteSplitFlag1 = 1;
+s32 gEnbVmd_SpriteSplitFlag2 = 1;
+s32 gEnbVmd_SpriteSplitFlag3 = 1;
+s32 gEnbVmd_SpriteSplitFlag4 = 1;
+s32 gEnbVmd_SpriteSplitFlag5 = 1;
+s32 gEnbVmd_SpriteSplitFlag6 = 1;
+s32 gEnbVmd_SpriteSplitFlag7 = 1;
+const u32 kEnbRoData_Table_654[64] = {0U};
+const u32 kEnbRoData_Table_655[64] = {0U};
+const u32 kEnbRoData_Table_656[64] = {0U};
+const u32 kEnbRoData_Table_657[64] = {0U};
+const u32 kEnbRoData_Table_658[64] = {0U};
+const u32 kEnbRoData_Table_659[64] = {0U};
+const u32 kEnbRoData_Table_660[64] = {0U};
+const u32 kEnbRoData_Table_661[64] = {0U};
+const u32 kEnbRoData_Table_662[64] = {0U};
+const u32 kEnbRoData_Table_663[64] = {0U};
+const u32 kEnbRoData_Table_664[64] = {0U};
+u32 kEnbRoData_Table_665[64] = {0U};
+const u32 kEnbRoData_Table_666[64] = {0U};
+const u32 kEnbRoData_Table_667[64] = {0U};
+const u32 kEnbRoData_Table_668[64] = {0U};
+const u32 kEnbRoData_Table_669[64] = {0U};
+const u32 kEnbRoData_Table_670[64] = {0U};
+const u32 kEnbRoData_Table_671[64] = {0U};
+const u32 kEnbRoData_Table_672[64] = {0U};
+const u32 kEnbRoData_Table_673[64] = {0U};
+const u32 kEnbRoData_Table_674[64] = {0U};
+const u32 kEnbRoData_Table_675[64] = {0U};
+const u32 kEnbRoData_Table_676[64] = {0U};
+const u32 kEnbRoData_Table_677[64] = {0U};
+u32 kEnbRoData_Table_678[64] = {0U};
+u32 kEnbRoData_Table_679[64] = {0U};
+const u32 kEnbRoData_Table_680[64] = {0U};
+const u32 kEnbRoData_Table_681[64] = {0U};
+const u32 kEnbRoData_Table_682[64] = {0U};
+const u32 kEnbRoData_Table_683[64] = {0U};
+const u32 kEnbRoData_Table_684[64] = {0U};
+const u32 kEnbRoData_Table_685[64] = {0U};
+const u32 kEnbRoData_Table_686[64] = {0U};
+const u32 kEnbRoData_Table_687[64] = {0U};
+const u32 kEnbRoData_Table_688[64] = {0U};
+const u32 kEnbRoData_Table_689[64] = {0U};
+const u32 kEnbRoData_Table_690[64] = {0U};
+const u32 kEnbRoData_Table_691[64] = {0U};
+const u32 kEnbRoData_Table_692[64] = {0U};
+const u32 kEnbRoData_Table_693[64] = {0U};
+const u32 kEnbRoData_Table_694[64] = {0U};
+const u32 kEnbRoData_Table_695[64] = {0U};
+const u32 kEnbRoData_Table_696[64] = {0U};
+const u32 kEnbRoData_Table_697[64] = {0U};
+const u32 kEnbRoData_Table_698[64] = {0U};
+const u32 kEnbRoData_Table_699[64] = {0U};
+const u32 kEnbRoData_Table_700[64] = {0U};
+const u32 kEnbRoData_Table_701[64] = {0U};
+const u32 kEnbRoData_Table_702[64] = {0U};
+const u32 kEnbRoData_Table_703[64] = {0U};
+const u32 kEnbRoData_Table_704[64] = {0U};
+const u32 kEnbRoData_Table_705[64] = {0U};
+const u32 kEnbRoData_Table_706[64] = {0U};
+const u32 kEnbRoData_Table_707[64] = {0U};
+const u32 kEnbRoData_Table_708[64] = {0U};
+const u32 kEnbRoData_Table_709[64] = {0U};
+const u32 kEnbRoData_Table_710[64] = {0U};
+const u32 kEnbRoData_Table_711[64] = {0U};
+const u32 kEnbRoData_Table_712[64] = {0U};
+const u32 kEnbRoData_Table_713[64] = {0U};
+const u32 kEnbRoData_Table_714[64] = {0U};
+const u32 kEnbRoData_Table_715[64] = {0U};
+const u32 kEnbRoData_Table_716[64] = {0U};
+const u32 kEnbRoData_Table_717[64] = {0U};
+const u32 kEnbRoData_Table_718[64] = {0U};
+const u32 kEnbRoData_Table_719[64] = {0U};
+const u32 kEnbRoData_Table_720[64] = {0U};
+const u32 kEnbRoData_Table_721[64] = {0U};
+const u32 kEnbRoData_Table_722[64] = {0U};
+const u32 kEnbRoData_Table_723[64] = {0U};
+const u32 kEnbRoData_Table_724[64] = {0U};
+const u32 kEnbRoData_Table_725[64] = {0U};
+const u32 kEnbRoData_Table_726[64] = {0U};
+const u32 kEnbRoData_Table_727[64] = {0U};
+const u32 kEnbRoData_Table_728[64] = {0U};
+const u32 kEnbRoData_Table_729[64] = {0U};
+const u32 kEnbRoData_Table_730[64] = {0U};
+const u32 kEnbRoData_Table_731[64] = {0U};
+const u32 kEnbRoData_Table_732[64] = {0U};
+const u32 kEnbRoData_Table_733[64] = {0U};
+const u32 kEnbRoData_Table_734[64] = {0U};
+const u32 kEnbRoData_Table_735[64] = {0U};
+const u32 kEnbRoData_Table_736[64] = {0U};
+const u32 kEnbRoData_Table_737[64] = {0U};
+const u32 kEnbRoData_Table_738[64] = {0U};
+const u32 kEnbRoData_Table_739[64] = {0U};
+const u32 kEnbRoData_Table_740[64] = {0U};
+const u32 kEnbRoData_Table_741[64] = {0U};
+const u32 kEnbRoData_Table_742[64] = {0U};
+const u32 kEnbRoData_Table_743[64] = {0U};
+const u32 kEnbRoData_Table_744[64] = {0U};
+const u32 kEnbRoData_Table_745[64] = {0U};
+const u32 kEnbRoData_Table_746[64] = {0U};
+const u32 kEnbRoData_Table_747[64] = {0U};
+u32 kEnbRoData_Table_748[64] = {0U};
+const u32 kEnbRoData_Table_749[64] = {0U};
+const u32 kEnbRoData_Table_750[64] = {0U};
+const u32 kEnbRoData_Table_751[64] = {0U};
+const u32 kEnbRoData_Table_752[64] = {0U};
+const u32 kEnbRoData_Table_753[64] = {0U};
+const u32 kEnbRoData_Table_754[64] = {0U};
+const u32 kEnbRoData_Table_755[64] = {0U};
+const u32 kEnbRoData_Table_756[64] = {0U};
+const u32 kEnbRoData_Table_757[64] = {0U};
+const u32 kEnbRoData_Table_758[64] = {0U};
+const u32 kEnbRoData_Table_759[64] = {0U};
+const u32 kEnbRoData_Table_760[64] = {0U};
+const u32 kEnbRoData_Table_761[64] = {0U};
+const u32 kEnbRoData_Table_762[64] = {0U};
+const u32 kEnbRoData_Table_763[64] = {0U};
+const u32 kEnbRoData_Table_764[64] = {0U};
+const u32 kEnbRoData_Table_765[64] = {0U};
+const u32 kEnbRoData_Table_766[64] = {0U};
+const u32 kEnbRoData_Table_767[64] = {0U};
+const u32 kEnbRoData_Table_768[64] = {0U};
+const u32 kEnbRoData_Table_769[64] = {0U};
+const u32 kEnbRoData_Table_770[64] = {0U};
+const u32 kEnbRoData_Table_771[64] = {0U};
+const u32 kEnbRoData_Table_772[64] = {0U};
+const u32 kEnbRoData_Table_773[64] = {0U};
+const u32 kEnbRoData_Table_774[64] = {0U};
+const u32 kEnbRoData_Table_775[64] = {0U};
+const u32 kEnbRoData_Table_776[64] = {0U};
+const u32 kEnbRoData_Table_777[64] = {0U};
+const u32 kEnbRoData_Table_778[64] = {0U};
+const u32 kEnbRoData_Table_779[64] = {0U};
+const u32 kEnbRoData_Table_780[64] = {0U};
+const u32 kEnbRoData_Table_781[64] = {0U};
+const u32 kEnbRoData_Table_782[64] = {0U};
+const u32 kEnbRoData_Table_783[64] = {0U};
+const u32 kEnbRoData_Table_784[64] = {0U};
+const u32 kEnbRoData_Table_785[64] = {0U};
+const u32 kEnbRoData_Table_786[64] = {0U};
+const u32 kEnbRoData_Table_787[64] = {0U};
+const u32 kEnbRoData_Table_788[64] = {0U};
+const u32 kEnbRoData_Table_789[64] = {0U};
+const u32 kEnbRoData_Table_790[64] = {0U};
+const u32 kEnbRoData_Table_791[64] = {0U};
+const u32 kEnbRoData_Table_792[64] = {0U};
+const u32 kEnbRoData_Table_793[64] = {0U};
+const u32 kEnbRoData_Table_794[64] = {0U};
+const u32 kEnbRoData_Table_795[64] = {0U};
+const u32 kEnbRoData_Table_796[64] = {0U};
+const u32 kEnbRoData_Table_797[64] = {0U};
+const u32 kEnbRoData_Table_798[64] = {0U};
+const u32 kEnbRoData_Table_799[64] = {0U};
+const u32 kEnbRoData_Table_800[64] = {0U};
+const u32 kEnbRoData_Table_801[64] = {0U};
+const u32 kEnbRoData_Table_802[64] = {0U};
+const u32 kEnbRoData_Table_803[64] = {0U};
+const u32 kEnbRoData_Table_804[64] = {0U};
+const u32 kEnbRoData_Table_805[64] = {0U};
+const u32 kEnbRoData_Table_806[64] = {0U};
+const u32 kEnbRoData_Table_807[64] = {0U};
+const u32 kEnbRoData_Table_808[64] = {0U};
+const u32 kEnbRoData_Table_809[64] = {0U};
+u32 kEnbRoData_Table_810[64] = {0U};
+const u32 kEnbRoData_Table_811[64] = {0U};
+const u32 kEnbRoData_Table_812[64] = {0U};
+const u32 kEnbRoData_Table_813[64] = {0U};
+const u32 kEnbRoData_Table_814[64] = {0U};
+const u32 kEnbRoData_Table_815[64] = {0U};
+const u32 kEnbRoData_Table_816[64] = {0U};
+const u32 kEnbRoData_Table_817[64] = {0U};
+const u32 kEnbRoData_Table_818[64] = {0U};
+const u32 kEnbRoData_Table_819[64] = {0U};
+const u32 kEnbRoData_Table_820[64] = {0U};
+const u32 kEnbRoData_Table_821[64] = {0U};
+const u32 kEnbRoData_Table_822[64] = {0U};
+const u32 kEnbRoData_Table_823[64] = {0U};
+const u32 kEnbRoData_Table_824[64] = {0U};
+const u32 kEnbRoData_Table_825[64] = {0U};
+const u32 kEnbRoData_Table_826[64] = {0U};
+const u32 kEnbRoData_Table_827[64] = {0U};
+const u32 kEnbRoData_Table_828[64] = {0U};
+const u32 kEnbRoData_Table_829[64] = {0U};
+const u32 kEnbRoData_Table_830[64] = {0U};
+const u32 kEnbRoData_Table_831[64] = {0U};
+const u32 kEnbRoData_Table_832[64] = {0U};
+const u32 kEnbRoData_Table_833[64] = {0U};
+const u32 kEnbRoData_Table_834[64] = {0U};
+const u32 kEnbRoData_Table_835[64] = {0U};
+const u32 kEnbRoData_Table_836[64] = {0U};
+const u32 kEnbRoData_Table_837[64] = {0U};
+const u32 kEnbRoData_Table_838[64] = {0U};
+const u32 kEnbRoData_Table_839[64] = {0U};
+const u32 kEnbRoData_Table_840[64] = {0U};
+const u32 kEnbRoData_Table_841[64] = {0U};
+const u32 kEnbRoData_Table_842[64] = {0U};
+const u32 kEnbRoData_Table_843[64] = {0U};
+const u32 kEnbRoData_Table_844[64] = {0U};
+const u32 kEnbRoData_Table_845[64] = {0U};
+const u32 kEnbRoData_Table_846[64] = {0U};
+const u32 kEnbRoData_Table_847[64] = {0U};
+const u32 kEnbRoData_Table_848[64] = {0U};
+const u32 kEnbRoData_Table_849[64] = {0U};
+const u32 kEnbRoData_Table_850[64] = {0U};
+const u32 kEnbRoData_Table_851[64] = {0U};
+const u32 kEnbRoData_Table_852[64] = {0U};
+const u32 kEnbRoData_Table_853[64] = {0U};
+const u32 kEnbRoData_Table_854[64] = {0U};
+const u32 kEnbRoData_Table_855[64] = {0U};
+const u32 kEnbRoData_Table_856[64] = {0U};
+const u32 kEnbRoData_Table_857[64] = {0U};
+const u32 kEnbRoData_Table_858[64] = {0U};
+const u32 kEnbRoData_Table_859[64] = {0U};
+const u32 kEnbRoData_Table_860[64] = {0U};
+const u32 kEnbRoData_Table_861[64] = {0U};
+const u32 kEnbRoData_Table_862[64] = {0U};
+const u32 kEnbRoData_Table_863[64] = {0U};
+const u32 kEnbRoData_Table_864[64] = {0U};
+const u32 kEnbRoData_Table_865[64] = {0U};
+const u32 kEnbRoData_Table_866[64] = {0U};
+const u32 kEnbRoData_Table_867[64] = {0U};
+const u32 kEnbRoData_Table_868[64] = {0U};
+const u32 kEnbRoData_Table_869[64] = {0U};
+const u32 kEnbRoData_Table_870[64] = {0U};
+const u32 kEnbRoData_Table_871[64] = {0U};
+const u32 kEnbRoData_Table_872[64] = {0U};
+const u32 kEnbRoData_Table_873[64] = {0U};
+const u32 kEnbRoData_Table_874[64] = {0U};
+const u32 kEnbRoData_Table_875[64] = {0U};
+const u32 kEnbRoData_Table_876[64] = {0U};
+const u32 kEnbRoData_Table_877[64] = {0U};
+u32 kEnbRoData_Table_878[64] = {0U};
+const u32 kEnbRoData_Table_879[64] = {0U};
+const u32 kEnbRoData_Table_880[64] = {0U};
+const u32 kEnbRoData_Table_881[64] = {0U};
+const u32 kEnbRoData_Table_882[64] = {0U};
+const u32 kEnbRoData_Table_883[64] = {0U};
+u32 kEnbRoData_Table_884[64] = {0U};
+u32 kEnbRoData_Table_885[64] = {0U};
+const u32 kEnbRoData_Table_886[64] = {0U};
+const u32 kEnbRoData_Table_887[64] = {0U};
+u32 kEnbRoData_Table_888[64] = {0U};
+const u32 kEnbRoData_Table_889[64] = {0U};
+const u32 kEnbRoData_Table_890[64] = {0U};
+const u32 kEnbRoData_Table_891[64] = {0U};
+const u32 kEnbRoData_Table_892[64] = {0U};
+const u32 kEnbRoData_Table_893[64] = {0U};
+const u32 kEnbRoData_Table_894[64] = {0U};
+const u32 kEnbRoData_Table_895[64] = {0U};
+const u32 kEnbRoData_Table_896[64] = {0U};
+const u32 kEnbRoData_Table_897[64] = {0U};
+const u32 kEnbRoData_Table_898[64] = {0U};
+const u32 kEnbRoData_Table_899[64] = {0U};
+const u32 kEnbRoData_Table_900[64] = {0U};
+const u32 kEnbRoData_Table_901[64] = {0U};
+const u32 kEnbRoData_Table_902[64] = {0U};
+const u32 kEnbRoData_Table_903[64] = {0U};
+const u32 kEnbRoData_Table_904[64] = {0U};
+const u32 kEnbRoData_Table_905[64] = {0U};
+const u32 kEnbRoData_Table_906[64] = {0U};
+const u32 kEnbRoData_Table_907[64] = {0U};
+const u32 kEnbRoData_Table_908[64] = {0U};
+const u32 kEnbRoData_Table_909[64] = {0U};
+const u32 kEnbRoData_Table_910[64] = {0U};
+s32 gEnbVmd_DebugSinglePrimIdx = -1;
+const u32 kEnbRoData_Table_912[64] = {0U};
+const u32 kEnbRoData_Table_913[64] = {0U};
+const u32 kEnbRoData_Table_914[64] = {0U};
+const u32 kEnbRoData_Table_915[64] = {0U};
+const u32 kEnbRoData_Table_916[64] = {0U};
+const u32 kEnbRoData_Table_917[64] = {0U};
+const u32 kEnbRoData_Table_918[64] = {0U};
+u32 kEnbRoData_Table_919[64] = {0U};
+const u32 kEnbRoData_Table_920[64] = {0U};
+const u32 kEnbRoData_Table_921[64] = {0U};
+const u32 kEnbRoData_Table_922[64] = {0U};
+const u32 kEnbRoData_Table_923[64] = {0U};
+const u32 kEnbRoData_Table_924[64] = {0U};
+u32 kEnbRoData_Table_925[64] = {0U};
+u32 kEnbRoData_Table_926[64] = {0U};
+const u32 kEnbRoData_Table_927[64] = {0U};
+const u32 kEnbRoData_Table_928[64] = {0U};
+const u32 kEnbRoData_Table_929[64] = {0U};
+const u32 kEnbRoData_Table_930[64] = {0U};
+const u32 kEnbRoData_Table_931[64] = {0U};
+const u32 kEnbRoData_Table_932[64] = {0U};
+const u32 kEnbRoData_Table_933[64] = {0U};
+const u32 kEnbRoData_Table_934[64] = {0U};
+const u32 kEnbRoData_Table_935[64] = {0U};
+const u32 kEnbRoData_Table_936[64] = {0U};
+const u32 kEnbRoData_Table_937[64] = {0U};
+u32 kEnbRoData_Table_938[64] = {0U};
+const u32 kEnbRoData_Table_939[64] = {0U};
+const u32 kEnbRoData_Table_940[64] = {0U};
+const u32 kEnbRoData_Table_941[64] = {0U};
+const u32 kEnbRoData_Table_942[64] = {0U};
+const u32 kEnbRoData_Table_943[64] = {0U};
+const u32 kEnbRoData_Table_944[64] = {0U};
+const u32 kEnbRoData_Table_945[64] = {0U};
+const u32 kEnbRoData_Table_946[64] = {0U};
+const u32 kEnbRoData_Table_947[64] = {0U};
+const u32 kEnbRoData_Table_948[64] = {0U};
+const u32 kEnbRoData_Table_949[64] = {0U};
+const u32 kEnbRoData_Table_950[64] = {0U};
+const u32 kEnbRoData_Table_951[64] = {0U};
+const u32 kEnbRoData_Table_952[64] = {0U};
+const u32 kEnbRoData_Table_953[64] = {0U};
+const u32 kEnbRoData_Table_954[64] = {0U};
+const u32 kEnbRoData_Table_955[64] = {0U};
+const u32 kEnbRoData_Table_956[64] = {0U};
+const u32 kEnbRoData_Table_957[64] = {0U};
+const u32 kEnbRoData_Table_958[64] = {0U};
+const u32 kEnbRoData_Table_959[64] = {0U};
+const u32 kEnbRoData_Table_960[64] = {0U};
+const u32 kEnbRoData_Table_961[64] = {0U};
+const u32 kEnbRoData_Table_962[64] = {0U};
+const u32 kEnbRoData_Table_963[64] = {0U};
+const u32 kEnbRoData_Table_964[64] = {0U};
+const u32 kEnbRoData_Table_965[64] = {0U};
+const u32 kEnbRoData_Table_966[64] = {0U};
+const u32 kEnbRoData_Table_967[64] = {0U};
+const u32 kEnbRoData_Table_968[64] = {0U};
+const u32 kEnbRoData_Table_969[64] = {0U};
+const u32 kEnbRoData_Table_970[64] = {0U};
+const u32 kEnbRoData_Table_971[64] = {0U};
+const u32 kEnbRoData_Table_972[64] = {0U};
+const u32 kEnbRoData_Table_973[64] = {0U};
+const u32 kEnbRoData_Table_974[64] = {0U};
+const u32 kEnbRoData_Table_975[64] = {0U};
+const u32 kEnbRoData_Table_976[64] = {0U};
+u32 kEnbRoData_Table_977[64] = {0U};
+const u32 kEnbRoData_Table_978[64] = {0U};
+const u32 kEnbRoData_Table_979[64] = {0U};
+const u32 kEnbRoData_Table_980[64] = {0U};
+const u32 kEnbRoData_Table_981[64] = {0U};
+const u32 kEnbRoData_Table_982[64] = {0U};
+const u32 kEnbRoData_Table_983[64] = {0U};
+const u32 kEnbRoData_Table_984[64] = {0U};
+const u32 kEnbRoData_Table_985[64] = {0U};
+const u32 kEnbRoData_Table_986[64] = {0U};
+const u32 kEnbRoData_Table_987[64] = {0U};
+const u32 kEnbRoData_Table_988[64] = {0U};
+const u32 kEnbRoData_Table_989[64] = {0U};
+const u32 kEnbRoData_Table_990[64] = {0U};
+const u32 kEnbRoData_Table_991[64] = {0U};
+const u32 kEnbRoData_Table_992[64] = {0U};
+const u32 kEnbRoData_Table_993[64] = {0U};
+u32 kEnbRoData_Table_994[64] = {0U};
+u32 kEnbRoData_Table_995[64] = {0U};
+const u32 kEnbRoData_Table_996[64] = {0U};
+u32 kEnbRoData_Table_997[64] = {0U};
+const u32 kEnbRoData_Table_998[64] = {0U};
+const u32 kEnbRoData_Table_999[64] = {0U};
+const u32 kEnbRoData_Table_1000[64] = {0U};
+const u32 kEnbRoData_Table_1001[64] = {0U};
+const u32 kEnbRoData_Table_1002[64] = {0U};
+const u32 kEnbRoData_Table_1003[64] = {0U};
+const u32 kEnbRoData_Table_1004[64] = {0U};
+const u32 kEnbRoData_Table_1005[64] = {0U};
+const u32 kEnbRoData_Table_1006[64] = {0U};
+const u32 kEnbRoData_Table_1007[64] = {0U};
+const u32 kEnbRoData_Table_1008[64] = {0U};
+const u32 kEnbRoData_Table_1009[64] = {0U};
+const u32 kEnbRoData_Table_1010[64] = {0U};

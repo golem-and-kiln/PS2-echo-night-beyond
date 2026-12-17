@@ -1,0 +1,115 @@
+{
+  "elf_name": "SLUS_209.28",
+  "size_bytes": 1721904,
+  "sha256": "d18b025b6f5b93c1e8bf4abf1773a363f9a2e5cedbca4f7c7ef6e818caa947b8",
+  "e_machine": 8,
+  "e_flags": "0x20924000",
+  "entry_point": "0x00100008",
+  "gp_value": "0x002ac370",
+  "gp_source": ".reginfo (ri_gp_value)",
+  "is_unstripped": false,
+  "symtab_total_entries": 0,
+  "symtab_function_count": 0,
+  "estimated_mips_stack_prologues": 3661,
+  "segments": [
+    {
+      "index": 0,
+      "vaddr": "0x00100000",
+      "file_offset": "0x00000080",
+      "file_size": 1721344,
+      "mem_size": 1866368,
+      "flags": "RWX"
+    },
+    {
+      "index": 1,
+      "vaddr": "0x002c7a80",
+      "file_offset": "0x001a4480",
+      "file_size": 0,
+      "mem_size": 0,
+      "flags": "RW-"
+    }
+  ],
+  "sections": [
+    {
+      "index": 1,
+      "name": ".shstrtab",
+      "vaddr": "0x00000000",
+      "file_offset": "0x001a4480",
+      "size": 45
+    },
+    {
+      "index": 2,
+      "name": ".strtab",
+      "vaddr": "0x00000000",
+      "file_offset": "0x00000000",
+      "size": 0
+    },
+    {
+      "index": 3,
+      "name": ".symtab",
+      "vaddr": "0x00000000",
+      "file_offset": "0x00000000",
+      "size": 0
+    },
+    {
+      "index": 4,
+      "name": "",
+      "vaddr": "0x00100000",
+      "file_offset": "0x00000080",
+      "size": 1721344
+    },
+    {
+      "index": 6,
+      "name": ".comment",
+      "vaddr": "0x00000000",
+      "file_offset": "0x001a44ad",
+      "size": 43
+    },
+    {
+      "index": 7,
+      "name": ".reginfo",
+      "vaddr": "0x00000000",
+      "file_offset": "0x001a44d8",
+      "size": 24
+    }
+  ],
+  "detected_sdk_markers": [
+    "_start",
+    "cri",
+    "free",
+    "printf",
+    "sceCd",
+    "sceGs",
+    "sceMc",
+    "sceSd",
+    "sceSif"
+  ],
+  "sample_disc_and_asset_strings": [
+    "[libpad.a = %d.%d, padman.irx = %d.%d]",
+    "libmc: too old release of mcserv.irx",
+    "libmc: too old release of mcman.irx",
+    "SIO2MAN.IRX",
+    "PADMAN.IRX",
+    "LIBSD.IRX",
+    "MODMIDI.IRX",
+    "MODHSYN.IRX",
+    "MODSEIN.IRX",
+    "CDVDSTM.IRX",
+    "MCMAN.IRX",
+    "MCSERV.IRX",
+    "SDRDRV.IRX",
+    "FSSD.IRX",
+    "FSSDSYTH.IRX",
+    "FSSDEVAG.IRX",
+    "FSSDADS.IRX",
+    "cdrom0:\\IOP\\IOPRP270.IMG;1",
+    "cdrom0:/pss/",
+    "cdrom0:/iop/",
+    "normal.tm2",
+    "move_yuka.tm2",
+    "concrete.tm2",
+    "ladder_tetu.tm2",
+    "carpet.tm2"
+  ],
+  "sample_unstripped_functions": []
+}

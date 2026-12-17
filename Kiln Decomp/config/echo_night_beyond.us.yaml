@@ -1,0 +1,42 @@
+# splat starter configuration: Echo Night - Beyond (SLUS_209.28)
+name: echo_night_beyond
+sha1: 8d0f712552caf903ae04d5d8b3c25568526cfca0
+options:
+  basename: echo_night_beyond
+  target_path: baserom/echo_night_beyond.rom
+  elf_path: build/echo_night_beyond.elf
+  base_path: ..
+  platform: ps2
+  compiler: MWCCPS2
+  gp_value: 0x002AC370
+  ld_gp_expression: "0x002AC370"
+
+  asm_path: asm
+  src_path: src
+  build_path: build
+  ld_script_path: build/splat.ld
+
+  symbol_addrs_path:
+    - config/symbol_addrs.txt
+  undefined_funcs_auto_path: config/undefined_funcs_auto.txt
+  undefined_syms_auto_path: config/undefined_syms_auto.txt
+
+  find_file_boundaries: False
+  disassemble_all: True
+  disasm_unknown: True
+  create_c_files: False
+  use_gp_rel_macro_nonmatching: True
+  string_encoding: ASCII
+  data_string_encoding: ASCII
+  mips_abi_gpr: numeric
+  mips_abi_float_regs: numeric
+
+segments:
+  - name: main
+    type: code
+    start: 0x000000
+    vram: 0x00100000
+    bss_size: 0x23680
+    subsegments:
+      - [0x000000, asm]
+  - [0x1A4400]
