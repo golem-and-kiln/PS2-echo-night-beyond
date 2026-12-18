@@ -18,7 +18,7 @@
 
 ---
 
-> **Start Here:** New to the decompilation? Read the **[Explorer's Guide (`Kiln Decomp/docs/GUIDE.md`)](Kiln%20Decomp/docs/GUIDE.md)** to jump straight to gameplay, audio, rendering, or save code.
+> **Start Here:** New to the decompilation? Read the **[Explorer's Guide (`kiln_decomp/docs/GUIDE.md`)](kiln_decomp/docs/GUIDE.md)** to jump straight to gameplay, audio, rendering, or save code.
 
 ## Kiln Decomp Progress
 
@@ -28,19 +28,19 @@
 
 | Folder | Files | Purpose |
 |---|---:|---|
-| [`Kiln Decomp/src/game/actor/`](Kiln%20Decomp/src/game/actor/) | 34 | actor subsystem routines and state |
-| [`Kiln Decomp/src/game/audio/`](Kiln%20Decomp/src/game/audio/) | 19 | audio subsystem routines and state |
-| [`Kiln Decomp/src/game/boot/`](Kiln%20Decomp/src/game/boot/) | 13 | boot subsystem routines and state |
-| [`Kiln Decomp/src/game/camera/`](Kiln%20Decomp/src/game/camera/) | 8 | camera subsystem routines and state |
-| [`Kiln Decomp/src/game/core/`](Kiln%20Decomp/src/game/core/) | 33 | core subsystem routines and state |
-| [`Kiln Decomp/src/game/event/`](Kiln%20Decomp/src/game/event/) | 5 | event subsystem routines and state |
-| [`Kiln Decomp/src/game/field/`](Kiln%20Decomp/src/game/field/) | 72 | field subsystem routines and state |
-| [`Kiln Decomp/src/game/math/`](Kiln%20Decomp/src/game/math/) | 10 | math subsystem routines and state |
-| [`Kiln Decomp/src/game/menu/`](Kiln%20Decomp/src/game/menu/) | 52 | menu subsystem routines and state |
-| [`Kiln Decomp/src/game/movie/`](Kiln%20Decomp/src/game/movie/) | 4 | movie subsystem routines and state |
-| [`Kiln Decomp/src/game/player/`](Kiln%20Decomp/src/game/player/) | 11 | player subsystem routines and state |
-| [`Kiln Decomp/src/game/render/`](Kiln%20Decomp/src/game/render/) | 91 | render subsystem routines and state |
-| [`Kiln Decomp/src/game/save/`](Kiln%20Decomp/src/game/save/) | 9 | save subsystem routines and state |
+| [`kiln_decomp/src/game/actor/`](kiln_decomp/src/game/actor/) | 34 | actor subsystem routines and state |
+| [`kiln_decomp/src/game/audio/`](kiln_decomp/src/game/audio/) | 19 | audio subsystem routines and state |
+| [`kiln_decomp/src/game/boot/`](kiln_decomp/src/game/boot/) | 13 | boot subsystem routines and state |
+| [`kiln_decomp/src/game/camera/`](kiln_decomp/src/game/camera/) | 8 | camera subsystem routines and state |
+| [`kiln_decomp/src/game/core/`](kiln_decomp/src/game/core/) | 33 | core subsystem routines and state |
+| [`kiln_decomp/src/game/event/`](kiln_decomp/src/game/event/) | 5 | event subsystem routines and state |
+| [`kiln_decomp/src/game/field/`](kiln_decomp/src/game/field/) | 72 | field subsystem routines and state |
+| [`kiln_decomp/src/game/math/`](kiln_decomp/src/game/math/) | 10 | math subsystem routines and state |
+| [`kiln_decomp/src/game/menu/`](kiln_decomp/src/game/menu/) | 52 | menu subsystem routines and state |
+| [`kiln_decomp/src/game/movie/`](kiln_decomp/src/game/movie/) | 4 | movie subsystem routines and state |
+| [`kiln_decomp/src/game/player/`](kiln_decomp/src/game/player/) | 11 | player subsystem routines and state |
+| [`kiln_decomp/src/game/render/`](kiln_decomp/src/game/render/) | 91 | render subsystem routines and state |
+| [`kiln_decomp/src/game/save/`](kiln_decomp/src/game/save/) | 9 | save subsystem routines and state |
 
 ## Legal & Clean-Room Notice
 
