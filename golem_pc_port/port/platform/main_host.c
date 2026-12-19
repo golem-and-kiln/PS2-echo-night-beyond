@@ -768,7 +768,7 @@ static void parse_options(int argc, char **argv) {
         port_options.disc = port_default_disc_path();
     }
     if (port_options.disc == NULL) {
-        fprintf(stderr, "EchoNightBeyondPort needs your own Echo Night - Beyond disc: --disc <image.chd/.iso or folder> (or ENB_DISC)\n");
+        fprintf(stderr, "EchoNightBeyondPort needs your own Echo Night - Beyond disc: drop your .chd/.iso into 'drop rom here', pass --disc <image.chd/.iso or folder> (or ENB_DISC), or launch via Golem\n");
         usage(argv[0]);
     }
 }
