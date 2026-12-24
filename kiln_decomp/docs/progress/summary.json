@@ -4,7 +4,7 @@
  "platform": "ps2",
  "mode": "semantic",
  "verify": "Semantic C99 + Oracle",
- "generated": "2026-12-17",
+ "generated": "2026-12-24",
  "measures": {
   "complete_code": 1366696,
   "complete_code_percent": 100.0,
@@ -123,6 +123,7 @@
   "raw_float_constants": 0,
   "local_declarations": 0,
   "local_declarations_in_headers": 0,
+  "local_volatile": 3,
   "total_globals": 5482,
   "named_globals": 5482
  },
@@ -138,11 +139,32 @@
   "max_file_lines": 1496,
   "c_file_count": 361,
   "export_ready": true,
-  "export_dir": "<path/to/Golem> and Kiln\\Kiln\\exports\\echo-night-beyond-decomp",
+  "export_dir": "exports/echo-night-beyond-decomp",
   "hex_globals_sample": [],
   "shadow_calls": 4504,
   "shadow_mismatches": 0,
   "shadow_verified": true
+ },
+ "standards": {
+  "version": "2026-12-24.1",
+  "refuse_total": 0,
+  "refuse_by_rule": {},
+  "flag_total": 18162,
+  "flag_by_rule": {
+   "todo_fields": 0,
+   "trace_only_overrides": 4819,
+   "untagged_provenance": 11802,
+   "local_volatile": 3,
+   "raw_case_labels": 243,
+   "plain_pointer_casts": 1295,
+   "partial_files": 0
+  },
+  "exceptions_applied": 0,
+  "provenance": {
+   "tagged_symbols": 0,
+   "untagged_named_symbols": 11802,
+   "by_source": {}
+  }
  },
  "units": [
   {

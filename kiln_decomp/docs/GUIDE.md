@@ -4,9 +4,9 @@ A plain-English map of the **Echo Night - Beyond** semantic C99 codebase for res
 
 ## Quick Stats
 
-- **Source Units:** `361` C99 files (`139,330` lines, `0` readability lint findings)
-- **Functions & Symbols:** `5,386` lifted functions / `6,319` named symbols
-- **Recovered Types:** `2,673` structs, `16,117` named fields, `5,482` named globals
+- 361 files totaling 139,330 lines of code
+- 5,386 functions with 6,319 symbols named
+- 2,673 structs, 16,117 fields, 5,482 globals
 
 ## Where to Find Things (`src/game/`)
 
